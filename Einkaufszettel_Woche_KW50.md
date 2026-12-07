@@ -1,23 +1,22 @@
 # Einkaufszettel – Woche
 
-Zusammengefasst aus dem aktuellen Essensplan (`Essensplan_Woche_KW49.md`).
+Zusammengefasst aus dem aktuellen Essensplan (`Essensplan_Woche_KW50.md`).
 
 ## Obst & Gemüse
 - Beeren (TK & frisch)
 - Birnen
-- Gurke
+- Frühlingszwiebeln
+- Hokkaido-Kürbis
 - Karotten
 - Paprika
 - Salat (Kopfsalat/Blattsalat)
 - Spinat (frisch/TK)
-- Süßkartoffeln
 - Äpfel
 
 ## Kühlregal / Milchprodukte
 - Feta light
-- Kefir (fettarm)
 - Milch
-- Reibekäse light
+- Protein-Drink (klein)
 - Skyr
 - Sojamilch
 - Wurst (Aufschnitt)
@@ -26,24 +25,26 @@ Zusammengefasst aus dem aktuellen Essensplan (`Essensplan_Woche_KW49.md`).
 - Marmelade
 
 ## Fleisch & Fisch
+- Fisch (weiß, nach Wahl)
 - Hühnchenbrust
-- Lachsfilet
+- Rindergulasch
+- Tofu
 
 ## Trockenware / Getreide / Hülsenfrüchte
 - Basmatireis
+- Mie- oder Reisnudeln
 - Reiswaffeln
-- Schwarze Bohnen
 - Vollkornbrot
 - Vollkornreis
 
 ## Nüsse & Samen
 - Chiasamen
+- Erdnussmus
 - Kürbiskerne
 - Leinsamen
 - Mandelmus
 - Mandeln
 - Pistazien
-- Sesam
 - Sonnenblumenkerne
 - Trockenobst (für Energyballs & Gym-Frühstück)
 
